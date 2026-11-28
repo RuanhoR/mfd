@@ -4,7 +4,7 @@
   "description": "Minecraft addon downloader website & cli (mfd)",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/RuanhoR/addon-downloader-website.git"
+    "url": "git+https://github.com/RuanhoR/mfd.git"
   },
   "keywords": [
     "Minecraft",
